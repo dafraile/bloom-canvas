@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.claude/
+canvas.html
+trace.json
+server.log
+*.egg-info/
+dist/
+build/
+.DS_Store
+nohup.out
